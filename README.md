@@ -2,7 +2,7 @@
 
 A single-page portfolio for an electrical engineering student building hardware accelerators and edge-AI systems. It shares its colours, type and layout habits with [NoSlack Labs](https://noslacklabs.com): a graphite panel, pale legends, one signal yellow, and space instead of boxes. Other hues appear only in the skills map.
 
-**Live:** [sushant-mishra-dtu.github.io/Portfolio](https://sushant-mishra-dtu.github.io/Portfolio/)
+**Live:** [noslacksushant.github.io/Portfolio](https://noslacksushant.github.io/Portfolio/)
 
 ## What's on the page
 - **Hero** with four project pictures side by side. Each opens its project, and on phones the strip swipes.

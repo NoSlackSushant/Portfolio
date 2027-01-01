@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sushant-mishra-dtu.github.io/Portfolio/sitemap.xml
+Sitemap: https://noslacksushant.github.io/Portfolio/sitemap.xml

@@ -4,7 +4,7 @@
     /* ---------- Live GitHub details ---------- */
     // Both are extras: the page reads correctly if GitHub is unreachable or rate-limited.
     (function github() {
-        var USER = 'sushant-mishra-dtu';
+        var USER = 'NoSlackSushant';
         var API = 'https://api.github.com/';
         function get(path) {
             return fetch(API + path).then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); });
